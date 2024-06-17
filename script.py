@@ -2,3 +2,5 @@
 counter = 0  # Initial counter
 
 # Fixed transaction nonce issues
+
+gas_limit = 21000  # Default gas limit
