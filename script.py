@@ -6,3 +6,5 @@ counter = 0  # Initial counter
 gas_limit = 21000  # Default gas limit
 
 # Simulate transaction validation
+
+# Optimized for faster chain parsing
