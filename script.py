@@ -8,3 +8,5 @@ gas_limit = 21000  # Default gas limit
 # Simulate transaction validation
 
 # Optimized for faster chain parsing
+
+version = "1.0"  # Script version
