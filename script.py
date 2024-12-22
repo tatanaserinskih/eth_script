@@ -10,3 +10,5 @@ gas_limit = 21000  # Default gas limit
 # Optimized for faster chain parsing
 
 version = "1.0"  # Script version
+
+# Added support for ERC-20 tokens
