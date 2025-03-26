@@ -14,3 +14,5 @@ version = "1.0"  # Script version
 # Added support for ERC-20 tokens
 
 tests = []  # Unit test placeholders
+
+counter = 0  # Initialize transaction counter
