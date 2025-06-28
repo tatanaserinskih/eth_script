@@ -18,3 +18,5 @@ tests = []  # Unit test placeholders
 counter = 0  # Initialize transaction counter
 
 nonce = random.randint(1, 1000)  # Random nonce for security
+
+# Added compliance verification
